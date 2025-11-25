@@ -1,0 +1,9 @@
+{
+  "info": { "name": "ClinixFlow API Tests" },
+  "item": [
+    {
+      "name": "Get Schedule",
+      "request": { "method": "GET", "url": "https://clinixflow.example.com/api/schedule" }
+    }
+  ]
+}
